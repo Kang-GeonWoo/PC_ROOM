@@ -1,6 +1,6 @@
 # 피시방 키오스크
 - GitHub를 사용하여 팀원들과 프로그램을 만들며 형상관리에 활용함.
-- 시연영상 : https://youtu.be/sHx8aYx18XY?si=O_vKtv4DHXr19nMm
+- 시연영상 : [https://youtu.be/sHx8aYx18XY?si=O_vKtv4DHXr19nMm](https://www.youtube.com/watch?v=BikWo89FdFY)
 
 ## ★ 수행기간
 2025.07.30 ~ 2025.07.31
